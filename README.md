@@ -130,31 +130,7 @@ External API
 
 OpenWeatherMap API
 
-📂 Folder Structure
-restaurant-voice-booking/
-│
-├── client/
-│   └── src/
-│       ├── components/
-│       │   └── VoiceAgent.jsx
-│       ├── services/
-│       │   ├── conversationManager.js
-│       │   ├── voiceService.js
-│       │   └── apiService.js
-│       └── App.js
-│
-├── server/
-│   ├── controllers/
-│   │   └── bookingController.js
-│   ├── models/
-│   │   └── Booking.js
-│   ├── routes/
-│   │   └── bookingRoutes.js
-│   ├── services/
-│   │   └── weatherService.js
-│   ├── config/
-│   │   └── database.js
-│   └── server.js
+
 │
 └── README.md
 
